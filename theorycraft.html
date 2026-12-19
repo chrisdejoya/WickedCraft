@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><title>Theorycraft · Wicked</title>
+<meta name="theme-color" content="#0e1319"><meta name="robots" content="noindex">
+<link rel="icon" href="images/classes-192.png"><link rel="stylesheet" href="scripts/theorycraft.css">
+</head>
+<body>
+<div id="app">
+<header class="topbar">
+ <div class="brand"><img src="images/uiMenuHubClassesIcon.png" alt=""><h1>No Rest for the Wicked</h1></div>
+ <div class="buildTools" role="group" aria-label="Saved builds">
+  <select id="library" aria-label="Saved builds"></select>
+  <div class="toolRow">
+   <button type="button" class="tool" data-do="new" aria-label="New build"><img src="images/uiAddEnchantIconWhite.png" alt=""></button>
+   <button type="button" class="tool" data-do="rename" aria-label="Rename build"><img src="images/build-rename.svg" alt=""></button>
+   <button type="button" class="tool" data-do="duplicate" aria-label="Duplicate build"><img src="images/build-duplicate.svg" alt=""></button>
+   <button type="button" class="tool" data-do="delete" aria-label="Delete build"><img src="images/build-delete.svg" alt=""></button>
+   <span class="toolRule" aria-hidden="true"></span>
+   <button type="button" class="tool" data-do="undo" aria-label="Undo last change" id="undo"><img src="images/build-undo.svg" alt=""></button>
+   <span class="toolRule" aria-hidden="true"></span>
+   <button type="button" class="tool" data-do="import" aria-label="Import build from JSON"><img src="images/build-import.svg" alt=""></button>
+   <button type="button" class="tool" data-do="export" aria-label="Export build to JSON"><img src="images/build-export.svg" alt=""></button>
+  </div>
+ </div>
+ <div class="appTools">
+  <small id="saveStatus" role="status"></small>
+  <button type="button" class="tool" data-do="offline" aria-label="Offline access"><img src="images/build-offline.svg" alt=""></button>
+  <button class="tool" data-do="patch" id="version" aria-label="Build and updates"></button>
+ </div>
+</header>
+<nav id="mobile"><button data-do="panel:stats">Character</button><button data-do="panel:kit">Loadout</button><button data-do="panel:browser">Classes</button></nav>
+<main>
+<section id="stats"><div class="heading"><img src="images/uiMenuHubStatsIcon.png" alt=""><h2>Character</h2><button data-do="resetStats">Reset stats</button></div>
+<div class="scroll"><div id="inputs"></div><div id="derived"></div><div id="options"></div></div></section>
+<section id="kit"><div class="heading"><img src="images/uiMenuHubInventoryIcon.png" alt=""><h2>Loadout</h2><button data-do="clear">Clear</button></div><div class="scroll" id="slots"></div></section>
+<section id="browser">
+<div id="hero"></div>
+<div class="tabs" id="tabs"></div>
+<div class="filter"><input type="search" id="search" placeholder="Search name or effect…" aria-label="Search name or effect"><button id="scope" data-do="scope">All classes</button><select id="filter" aria-label="Filter results"></select></div>
+<div id="target"></div>
+<div id="results" class="scroll"></div>
+<div id="inspect"><div class="insHead" id="itemHead"></div><div id="itemContent"><div id="player"></div><div id="readout" class="text scroll"></div></div></div>
+</section>
+</main>
+</div>
+<dialog id="modal"></dialog><input id="patchFile" type="file" hidden accept=".json"><input id="clipsDir" type="file" hidden multiple><input id="importer" type="file" hidden accept=".json"><div id="toast" role="status" hidden></div>
+<script src="data/classes.js"></script><script src="scripts/core.js"></script><script src="scripts/simulator.js"></script><script src="scripts/theorycraft.js"></script><script src="scripts/offline.js"></script>
+</body></html>

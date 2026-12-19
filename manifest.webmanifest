@@ -1,0 +1,22 @@
+{
+  "name": "Wicked Theorycraft",
+  "short_name": "Theorycraft",
+  "id": "./",
+  "start_url": "./theorycraft.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080b10",
+  "theme_color": "#0a0e14",
+  "icons": [
+    {
+      "src": "images/classes-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "images/classes-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
